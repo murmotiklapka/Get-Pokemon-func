@@ -17,7 +17,7 @@ async function getPokemon(pokemon, path, type, id, first) {
     container.appendChild(element);
 }
 
-let pokemon_ = prompt('Print you pokemon or random.')
+let pokemon_ = prompt('Print your pokemon(id or name) or 'random'.')
 
 let id_ = 'front_shiny'
 getPokemon(pokemon_, id_, "img", id_, '');
